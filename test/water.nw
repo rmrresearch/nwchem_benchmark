@@ -1,0 +1,15 @@
+start water
+title "H2O SCF test"
+memory total 1000 mb
+
+geometry units angstrom
+  O   0.000   0.000   0.117
+  H   0.000   0.757  -0.469
+  H   0.000  -0.757  -0.469
+end
+
+basis
+  * library 6-31g*
+end
+
+task scf energy
