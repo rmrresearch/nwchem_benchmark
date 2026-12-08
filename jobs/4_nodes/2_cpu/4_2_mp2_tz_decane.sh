@@ -1,8 +1,8 @@
 #!/bin/bash
 #SBATCH --job-name=4_2_mp2_tz_decane
 #SBATCH --nodes=4
-#SBATCH --ntasks=4
-#SBATCH --cpus-per-task=2
+#SBATCH --ntasks-per-node=2
+#SBATCH --cpus-per-task=1
 #SBATCH --hint=nomultithread
 #SBATCH --mem=0
 #SBATCH --exclusive
@@ -13,7 +13,7 @@
 #SBATCH --mail-user=jl13@iastate.edu
 
 module load paraview/5.13.3 nwchem/7.3.1-py313-openmpi4-in5lzye
-export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
+export OMP_NUM_THREADS=1
 
 cd alkane_benchmark
 mkdir -p $SLURM_JOB_ID

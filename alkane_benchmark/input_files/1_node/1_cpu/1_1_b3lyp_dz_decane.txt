@@ -1,7 +1,7 @@
 echo
 start decane
 
-memory total 1803922 mb
+memory total 1623529 mb
 
 scratch_dir ./scratch
 permanent_dir ./scratch
